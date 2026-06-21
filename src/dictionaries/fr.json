@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "siteName": "Luno",
+    "home": {
+      "title": "Luno — un esprit plus apaisé, une respiration à la fois",
+      "description": "Luno est un compagnon de pleine conscience kawaii pour iPhone : exercices de respiration, séances de sommeil et de méditation, citations quotidiennes fondées sur la recherche et affirmations privées sur l'appareil. 100 % sur votre appareil. Sans compte. Sans suivi."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité — Luno",
+      "description": "Comment Luno traite vos données : il ne le fait pas. Tout reste sur votre appareil. Aucun compte, aucune analyse, aucun suivi, rien n'est vendu ni partagé."
+    },
+    "support": {
+      "title": "Assistance et FAQ — Luno",
+      "description": "Aide, questions fréquentes et comment contacter l'équipe Luno."
+    },
+    "terms": {
+      "title": "Conditions d'utilisation — Luno",
+      "description": "Les conditions simples et honnêtes pour utiliser Luno, y compris notre avertissement santé et bien-être."
+    }
+  },
+  "nav": {
+    "features": "Fonctions",
+    "science": "La science",
+    "privacy": "Confidentialité",
+    "support": "Assistance",
+    "themeLabel": "Basculer entre le mode clair et sombre"
+  },
+  "hero": {
+    "eyebrow": "Pleine conscience pour iPhone",
+    "titleLine1": "un esprit apaisé,",
+    "titleAccent": "une respiration",
+    "titleLine2": "à la fois",
+    "subtitle": "Voici Luno, un petit esprit lunaire endormi qui respire avec vous, apaise vos soirées et garde votre calme tout près. Doux par conception, privé par défaut.",
+    "comingSoon": "Bientôt sur l'",
+    "appStore": "App Store",
+    "secondaryCta": "Voir comment ça marche",
+    "trust": [
+      "100 % sur votre appareil",
+      "Aucun compte requis",
+      "5 langues"
+    ]
+  },
+  "phone": {
+    "greeting": "bonsoir",
+    "quote": "De petits moments d'attention réguliers peuvent apaiser un esprit agité.",
+    "quoteCitation": "Inspiré de Goyal et al. (2014), JAMA Internal Medicine",
+    "streak": "7 nuits",
+    "streakUnit": "série actuelle",
+    "affirmationTitle": "Affirmation du jour",
+    "affirmation": "tu as le droit de te reposer. ce moment suffit.",
+    "breathPhase": "inspire",
+    "breathHint": "suis l'anneau avec Luno",
+    "startSession": "Commencer une séance",
+    "tabHome": "Accueil",
+    "tabBreathe": "Respirer",
+    "tabSessions": "Séances",
+    "tabYou": "Vous"
+  },
+  "features": {
+    "eyebrow": "Ce qu'il contient",
+    "title": "Tout pour un esprit plus calme",
+    "subtitle": "Cinq coins de calme, un compagnon tout en douceur. Sans désordre, sans pression : seulement ce qui aide vraiment.",
+    "items": [
+      {
+        "icon": "wind",
+        "title": "Respire avec Luno",
+        "desc": "Respiration guidée — schémas box, 4-7-8 et relax — rythmée par un anneau lumineux qui grandit et s'adoucit tandis que Luno respire à vos côtés, avec un retour haptique délicat."
+      },
+      {
+        "icon": "moon",
+        "title": "Sommeil et méditation",
+        "desc": "Des séances apaisantes pour laisser filer la journée et vous abandonner. Au rythme de la respiration, jamais pressées, pensées pour la dernière heure avant le sommeil."
+      },
+      {
+        "icon": "quote",
+        "title": "Une pensée à garder",
+        "desc": "Une réflexion quotidienne sur la santé mentale, chacune fondée sur une véritable étude évaluée par des pairs et affichée avec sa citation APA complète, pour que le calme repose sur des bases."
+      },
+      {
+        "icon": "sparkles",
+        "title": "Des affirmations faites pour vous",
+        "desc": "Des affirmations personnelles, au présent, créées en privé sur votre iPhone avec Apple Intelligence. Elles sont générées sur l'appareil : rien n'est jamais envoyé à un serveur."
+      },
+      {
+        "icon": "flame",
+        "title": "Préservée, jamais forcée",
+        "desc": "Des séries, de l'XP et des badges qui célèbrent en douceur. Un jour manqué et votre série s'endort simplement : une respiration la réveille. Sans culpabilité, sans cris."
+      }
+    ],
+    "more": [
+      "Dynamic Island",
+      "Rappels en douceur",
+      "Clair et sombre",
+      "Liquid Glass · iOS 26",
+      "Sans publicité, jamais"
+    ]
+  },
+  "science": {
+    "eyebrow": "Fondé sur la recherche",
+    "title": "Un calme avec des bases",
+    "subtitle": "Les citations quotidiennes et la psychoéducation de Luno reposent sur une science réelle et vérifiée : 22 sources évaluées par des pairs, chacune citée pour que vous puissiez lire l'original.",
+    "highlightValue": "22",
+    "highlightLabel": "sources évaluées par des pairs, chacune citée au format APA",
+    "stats": [
+      {
+        "value": "~1 milliard",
+        "label": "de personnes vivaient avec un trouble de santé mentale en 2019, dont 1 adolescent sur 7.",
+        "cite": "Organisation mondiale de la santé (2022)"
+      },
+      {
+        "value": "Moins de stress",
+        "label": "La respiration diaphragmatique lente est associée à une meilleure attention et à moins de stress chez les adultes en bonne santé.",
+        "cite": "Ma et al. (2017), Frontiers in Psychology"
+      },
+      {
+        "value": "Des jours plus légers",
+        "label": "Les programmes de méditation de pleine conscience montrent des preuves modérées pour atténuer l'anxiété, la dépression et la douleur.",
+        "cite": "Goyal et al. (2014), JAMA Internal Medicine"
+      },
+      {
+        "value": "Des nuits plus douces",
+        "label": "Le sommeil aide le cerveau à traiter et à adoucir les émotions difficiles.",
+        "cite": "Walker et van der Helm (2009)"
+      }
+    ],
+    "note": "Chaque citation est une paraphrase fidèle de résultats établis, formulée avec chaleur pour Luno — et non une citation textuelle — et toujours présentée avec sa source pour que vous puissiez accéder à la recherche originale.",
+    "disclaimer": "Luno sert à l'éducation et au bien-être. Ce n'est pas un avis médical ni un substitut à un suivi professionnel. Si vous traversez une période difficile, adressez-vous à un professionnel qualifié ou aux services d'urgence de votre région."
+  },
+  "how": {
+    "eyebrow": "Un rituel tout doux",
+    "title": "Trois respirations pour commencer",
+    "steps": [
+      {
+        "title": "Ouvrez et expirez",
+        "desc": "Luno vous accueille avec le ciel nocturne, une pensée pour la journée et une seule chose apaisante à faire ensuite."
+      },
+      {
+        "title": "Respirez ensemble",
+        "desc": "Suivez l'anneau qui se dilate et se relâche. Luno respire en synchronie : inspire, retiens, relâche."
+      },
+      {
+        "title": "Laissez cela s'accumuler",
+        "desc": "Chaque moment de calme se rassemble comme des étoiles : une série paisible, un peu d'XP et Luno qui brille un peu plus fort."
+      }
+    ]
+  },
+  "privacyFirst": {
+    "eyebrow": "Privé par défaut",
+    "title": "Votre calme reste le vôtre",
+    "subtitle": "Luno a été conçu pour que votre vie intérieure ne quitte jamais vos mains. Il n'y a rien à connecter, et rien que nous puissions voir.",
+    "points": [
+      {
+        "title": "100 % sur votre appareil",
+        "desc": "Séries, séances, journaux d'humeur et favoris sont stockés localement avec SwiftData : sur votre iPhone, pas sur nos serveurs."
+      },
+      {
+        "title": "IA sur l'appareil",
+        "desc": "Les affirmations sont générées par les Foundation Models d'Apple, directement sur votre appareil. Vos mots ne voyagent jamais jusqu'à nous ni à quiconque."
+      },
+      {
+        "title": "Sans compte, sans suivi",
+        "desc": "Aucune inscription, aucun e-mail, aucun SDK d'analyse, aucun traceur tiers, aucune publicité. Rien à votre sujet n'est collecté."
+      },
+      {
+        "title": "Rien n'est vendu, jamais",
+        "desc": "Nous n'avons aucune donnée à vendre, partager ou louer, puisque rien ne quitte votre téléphone au départ."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prenons une lente respiration, ensemble",
+    "subtitle": "Luno arrive bientôt. Un coin plus calme et plus doux de votre iPhone, très prochainement.",
+    "comingSoon": "Bientôt sur l'",
+    "appStore": "App Store",
+    "footnote": "iPhone · iOS 26 · Gratuit pour commencer"
+  },
+  "footer": {
+    "tagline": "Un esprit lunaire kawaii pour respirer, dormir et trouver le calme, privé par conception.",
+    "privacy": "Politique de confidentialité",
+    "support": "Assistance",
+    "terms": "Conditions d'utilisation",
+    "rights": "Tous droits réservés.",
+    "madeWith": "Fait en silence, pour des nuits plus apaisées."
+  },
+  "legal": {
+    "lastUpdatedLabel": "Dernière mise à jour",
+    "lastUpdatedDate": "21 juin 2026",
+    "backHome": "Retour à l'accueil",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "intro": [
+        "Nous avons conçu Luno avec la confidentialité comme premier principe, pas comme une réflexion après coup. Luno est un compagnon de pleine conscience, et ce que vous lui confiez — votre respiration, vos humeurs, vos moments de calme — est profondément personnel. C'est pourquoi nous avons conçu Luno pour que tout cela reste entièrement entre vos mains.",
+        "En bref : Luno fonctionne entièrement sur votre appareil. Il n'y a pas de compte, rien à connecter, et aucune donnée qui nous parvienne. Cette politique explique exactement ce que cela signifie."
+      ],
+      "sections": [
+        {
+          "heading": "Ce que nous collectons",
+          "paragraphs": [
+            "Nous ne collectons aucune donnée personnelle. Aucune. Luno n'a pas d'inscription ni de connexion, et ne demande ni e-mail, ni nom, ni numéro de téléphone.",
+            "Nous n'utilisons aucun outil d'analyse, aucun SDK de suivi des plantages, aucun réseau publicitaire ni traceur tiers d'aucune sorte. Nous ne construisons aucun profil de vous et nous ne savons pas qui vous êtes."
+          ]
+        },
+        {
+          "heading": "Où vivent vos données",
+          "paragraphs": [
+            "Tout ce que vous créez dans Luno — vos séries, séances terminées, journaux d'humeur, citations et affirmations favorites et vos réglages — est stocké localement sur votre appareil avec SwiftData, le cadre de stockage sur l'appareil d'Apple.",
+            "Ces informations restent sur votre iPhone. Nous n'exploitons aucun serveur qui les reçoive, et elles ne nous sont jamais transmises."
+          ]
+        },
+        {
+          "heading": "Affirmations par IA sur l'appareil",
+          "paragraphs": [
+            "Les affirmations personnalisées de Luno sont générées avec les Foundation Models d'Apple (Apple Intelligence), qui s'exécutent directement sur votre appareil. Le texte est créé sur l'appareil et n'est envoyé ni à nous ni à un tiers pour être produit.",
+            "L'intelligence sur l'appareil d'Apple est régie par les protections de confidentialité propres à Apple. Luno ne transmet le contenu de vos affirmations nulle part."
+          ]
+        },
+        {
+          "heading": "Notifications",
+          "paragraphs": [
+            "Si vous choisissez d'activer les rappels, Luno planifie des notifications locales sur votre appareil. iOS les crée et les délivre localement : nous n'exploitons aucun serveur de notifications push, et les notifications ne transportent aucune donnée personnelle vers ou depuis nous.",
+            "Vous pouvez désactiver les rappels à tout moment, dans l'app ou dans les Réglages d'iOS."
+          ]
+        },
+        {
+          "heading": "iCloud et sauvegardes",
+          "paragraphs": [
+            "Si vous avez activé la sauvegarde iCloud ou la sauvegarde de l'appareil pour votre iPhone, vos données Luno peuvent être incluses dans votre propre sauvegarde Apple. Cette sauvegarde vous appartient, réside dans votre compte Apple et est régie par les conditions de confidentialité d'Apple : nous n'y avons jamais accès."
+          ]
+        },
+        {
+          "heading": "Aucun tiers",
+          "paragraphs": [
+            "Luno ne comporte aucune publicité tierce, aucun courtier en données et aucune analyse externe. Nous ne vendons, ne partageons, ne louons ni n'échangeons vos données, car aucune donnée ne quitte votre appareil pour que nous la traitions."
+          ]
+        },
+        {
+          "heading": "Confidentialité des enfants",
+          "paragraphs": [
+            "Luno ne s'adresse pas aux enfants de moins de 13 ans, et nous ne collectons sciemment aucune information personnelle de quiconque — enfants ou adultes — puisque nous ne collectons absolument rien."
+          ]
+        },
+        {
+          "heading": "Votre contrôle",
+          "paragraphs": [
+            "Comme vos données vivent uniquement sur votre appareil, vous gardez toujours le contrôle. Vous pouvez effacer tout ce que Luno a stocké en réinitialisant vos données dans l'app, ou en supprimant l'app de votre iPhone, ce qui efface ses données locales en même temps.",
+            "Pour toute question sur votre confidentialité, vous pouvez nous écrire à tout moment à l'adresse ci-dessous."
+          ]
+        },
+        {
+          "heading": "Modifications de cette politique",
+          "paragraphs": [
+            "Si nous changions un jour le fonctionnement de Luno d'une manière qui affecte cette politique, nous mettrions à jour cette page et réviserions la date en haut. Comme Luno ne collecte aucune donnée aujourd'hui, tout changement futur serait expliqué ici clairement et en langage simple."
+          ]
+        }
+      ],
+      "contactHeading": "Contact",
+      "contactText": "Des questions sur la confidentialité ? Écrivez-nous à",
+      "email": "alehernandezm@msev.gob.mx"
+    },
+    "support": {
+      "title": "Assistance",
+      "intro": [
+        "Besoin d'un coup de main, vous avez repéré quelque chose d'étrange ou vous avez une idée ? Nous sommes une petite équipe et nous lisons vraiment tout. Le moyen le plus rapide de nous joindre est l'e-mail : nous visons une réponse sous 48 heures."
+      ],
+      "contactHeading": "Nous contacter",
+      "contactText": "Écrivez-nous à",
+      "email": "alehernandezm@msev.gob.mx",
+      "responseNote": "Nous répondons généralement sous 48 heures.",
+      "faqHeading": "Questions fréquentes",
+      "faqs": [
+        {
+          "q": "Luno fonctionne-t-il hors ligne ?",
+          "a": "Oui. Luno fonctionne entièrement sur votre appareil ; la respiration, les séances, les citations et les affirmations marchent donc sans connexion internet."
+        },
+        {
+          "q": "Ai-je besoin d'un compte ?",
+          "a": "Non. Aucune inscription, aucune connexion. Vous ouvrez l'app et vous commencez : rien à retenir, rien à créer."
+        },
+        {
+          "q": "Mes données sont-elles privées ?",
+          "a": "Totalement. Vos séries, humeurs et séances restent sur votre iPhone via SwiftData. Nous ne collectons aucune donnée et n'exploitons aucun serveur qui les reçoive. Consultez notre Politique de confidentialité pour le tableau complet."
+        },
+        {
+          "q": "Comment les affirmations sont-elles créées ?",
+          "a": "Elles sont générées sur votre appareil avec les Foundation Models d'Apple (Apple Intelligence). Vos mots sont produits localement et ne nous sont jamais envoyés, ni à personne d'autre."
+        },
+        {
+          "q": "Les citations quotidiennes sont-elles de vraies recherches ?",
+          "a": "Oui. Chaque citation et note de psychoéducation repose sur une source vérifiée et évaluée par des pairs, affichée avec sa citation APA complète, pour que vous puissiez lire l'étude d'origine."
+        },
+        {
+          "q": "Et si je manque un jour, est-ce que je perds ma série ?",
+          "a": "Luno est tout en douceur. Votre série s'endort simplement, et une seule respiration la réveille. Sans culpabilité, sans rappels agressifs."
+        },
+        {
+          "q": "Quelles langues Luno parle-t-il ?",
+          "a": "Luno est entièrement localisé en anglais, espagnol, français, chinois simplifié et japonais."
+        },
+        {
+          "q": "Luno est-il une app médicale ou de thérapie ?",
+          "a": "Non. Luno soutient le bien-être et l'éducation, mais ce n'est pas un avis médical ni un substitut à un suivi professionnel. Si vous traversez une période difficile, adressez-vous à un professionnel qualifié ou aux services d'urgence de votre région."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "intro": [
+        "Ces conditions couvrent votre utilisation de Luno. Nous les avons gardées courtes et honnêtes. En utilisant l'app, vous acceptez ce qui suit."
+      ],
+      "sections": [
+        {
+          "heading": "Votre licence d'utilisation de Luno",
+          "paragraphs": [
+            "Nous vous accordons une licence personnelle, non exclusive et non transférable pour utiliser Luno sur des appareils que vous possédez ou contrôlez, pour votre usage personnel et non commercial. L'app et son contenu restent les nôtres."
+          ]
+        },
+        {
+          "heading": "Avertissement santé et bien-être",
+          "paragraphs": [
+            "Luno est une app de pleine conscience et de bien-être destinée à l'éducation générale et à la relaxation. Ce n'est pas un avis médical, ni un diagnostic, ni un substitut à un suivi professionnel en santé mentale ou en médecine.",
+            "Les citations et la psychoéducation de Luno sont paraphrasées à partir de recherches publiées, à des fins de compréhension générale, et ne constituent pas des conseils cliniques personnalisés. Si vous êtes en détresse ou en crise, contactez immédiatement un professionnel qualifié ou les services d'urgence de votre région."
+          ]
+        },
+        {
+          "heading": "Usage acceptable",
+          "paragraphs": [
+            "Veuillez utiliser Luno de manière légale et conforme à sa vocation. N'essayez pas de faire de l'ingénierie inverse, de perturber ou de détourner l'app, et ne l'utilisez pas d'une manière qui pourrait nuire à autrui ou enfreindre la loi applicable."
+          ]
+        },
+        {
+          "heading": "Propriété intellectuelle",
+          "paragraphs": [
+            "Le nom, le design, la mascotte, le contenu rédactionnel et le logiciel de Luno sont protégés par des droits de propriété intellectuelle et appartiennent au développeur. L'utilisation de l'app ne vous transfère aucun de ces droits."
+          ]
+        },
+        {
+          "heading": "L'app est fournie « en l'état »",
+          "paragraphs": [
+            "Nous travaillons avec soin pour rendre Luno paisible et fiable, mais il est fourni « en l'état », sans garantie d'aucune sorte. Nous ne garantissons pas qu'il sera ininterrompu, exempt d'erreurs ou adapté à un usage particulier."
+          ]
+        },
+        {
+          "heading": "Limitation de responsabilité",
+          "paragraphs": [
+            "Dans toute la mesure permise par la loi, le développeur n'est pas responsable des dommages indirects, accessoires ou consécutifs découlant de votre utilisation de Luno. Luno est un outil de soutien, pas un prestataire de soins."
+          ]
+        },
+        {
+          "heading": "Modifications",
+          "paragraphs": [
+            "Nous pouvons mettre à jour l'app et ces conditions de temps à autre. Lorsque nous apportons des changements importants à ces conditions, nous mettons à jour la date en haut de cette page."
+          ]
+        },
+        {
+          "heading": "Droit applicable",
+          "paragraphs": [
+            "Ces conditions sont régies par les lois du Mexique, où le développeur est établi, sans égard aux principes de conflit de lois."
+          ]
+        }
+      ],
+      "contactHeading": "Contact",
+      "contactText": "Des questions sur ces conditions ? Écrivez-nous à",
+      "email": "alehernandezm@msev.gob.mx"
+    }
+  }
+}

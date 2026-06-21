@@ -16,7 +16,7 @@ const rounded = Nunito({
   display: "swap",
 });
 
-const SITE = "https://luno-web.vercel.app";
+const SITE = "https://luno-web-sigma.vercel.app";
 const OG_LOCALE: Record<Locale, string> = {
   en: "en_US",
   es: "es_ES",

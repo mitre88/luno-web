@@ -4,7 +4,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale } from "@/i18n/config";
 import LegalShell, { LegalSection } from "@/components/LegalShell";
 
-const SITE = "https://luno-web.vercel.app";
+const SITE = "https://luno-web-sigma.vercel.app";
 
 export async function generateMetadata({
   params,

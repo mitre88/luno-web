@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE = "https://luno-web.vercel.app";
+const SITE = "https://luno-web-sigma.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
   return {

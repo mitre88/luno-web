@@ -4,7 +4,7 @@ import ThemeProvider from "@/components/ThemeProvider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://luno-web.vercel.app"),
+  metadataBase: new URL("https://luno-web-sigma.vercel.app"),
   title: {
     default: "Luno",
     template: "%s",

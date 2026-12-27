@@ -2,16 +2,16 @@ import Reveal from "@/components/Reveal";
 import Starfield from "@/components/Starfield";
 import LunoMascot from "@/components/LunoMascot";
 import AppStoreBadge from "@/components/AppStoreBadge";
+import type { Locale } from "@/i18n/config";
 
 type CTATexts = {
   title: string;
   subtitle: string;
-  comingSoon: string;
-  appStore: string;
+  badgeLabel: string;
   footnote: string;
 };
 
-export default function FinalCTA({ t }: { t: CTATexts }) {
+export default function FinalCTA({ locale, t }: { locale: Locale; t: CTATexts }) {
   return (
     <section className="bg-base">
       <div className="mx-auto max-w-6xl px-5 pb-28 pt-10 sm:px-8">
@@ -32,7 +32,7 @@ export default function FinalCTA({ t }: { t: CTATexts }) {
               </p>
 
               <div className="mt-9 flex justify-center">
-                <AppStoreBadge comingSoonLabel={t.comingSoon} onLabel={t.appStore} />
+                <AppStoreBadge locale={locale} label={t.badgeLabel} />
               </div>
 
               <p className="mt-6 text-sm text-content-tertiary">{t.footnote}</p>

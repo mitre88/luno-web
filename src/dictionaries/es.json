@@ -31,8 +31,7 @@
     "titleAccent": "una respiración",
     "titleLine2": "a la vez",
     "subtitle": "Te presentamos a Luno, un pequeño espíritu lunar dormilón que respira contigo, calma tus noches y mantiene tu serenidad cerca. Suave por diseño, privado por defecto.",
-    "comingSoon": "Muy pronto en la",
-    "appStore": "App Store",
+    "badgeLabel": "Descárgalo en el App Store",
     "secondaryCta": "Mira cómo funciona",
     "trust": [
       "100% en tu dispositivo",
@@ -170,8 +169,7 @@
   "cta": {
     "title": "Tomemos una respiración lenta, juntos",
     "subtitle": "Luno está por llegar. Un rincón más tranquilo y amable de tu iPhone, muy pronto.",
-    "comingSoon": "Muy pronto en la",
-    "appStore": "App Store",
+    "badgeLabel": "Descárgalo en el App Store",
     "footnote": "iPhone · iOS 26 · Gratis para empezar"
   },
   "footer": {

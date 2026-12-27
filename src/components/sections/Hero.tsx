@@ -2,6 +2,7 @@ import Reveal from "@/components/Reveal";
 import Starfield from "@/components/Starfield";
 import PhoneMockup, { type PhoneTexts } from "@/components/PhoneMockup";
 import AppStoreBadge from "@/components/AppStoreBadge";
+import type { Locale } from "@/i18n/config";
 
 type HeroTexts = {
   eyebrow: string;
@@ -9,8 +10,7 @@ type HeroTexts = {
   titleAccent: string;
   titleLine2: string;
   subtitle: string;
-  comingSoon: string;
-  appStore: string;
+  badgeLabel: string;
   secondaryCta: string;
   trust: string[];
 };
@@ -20,7 +20,7 @@ export default function Hero({
   t,
   phone,
 }: {
-  locale: string;
+  locale: Locale;
   t: HeroTexts;
   phone: PhoneTexts;
 }) {
@@ -59,7 +59,7 @@ export default function Hero({
 
           <Reveal delay={0.24}>
             <div className="mt-9 flex flex-col items-center gap-4 sm:flex-row lg:items-start">
-              <AppStoreBadge comingSoonLabel={t.comingSoon} onLabel={t.appStore} />
+              <AppStoreBadge locale={locale} label={t.badgeLabel} height={58} />
               <a
                 href={`/${locale}#how`}
                 className="inline-flex h-[58px] items-center gap-2 rounded-2xl border border-separator bg-surface/60 px-6 font-semibold text-content backdrop-blur transition-colors hover:bg-primary-soft"

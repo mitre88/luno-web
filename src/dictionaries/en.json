@@ -31,8 +31,7 @@
     "titleAccent": "one breath",
     "titleLine2": "at a time",
     "subtitle": "Meet Luno — a sleepy little moon spirit who breathes with you, settles your evenings, and keeps your calm close. Gentle by design, private by default.",
-    "comingSoon": "Coming soon on the",
-    "appStore": "App Store",
+    "badgeLabel": "Download on the App Store",
     "secondaryCta": "See how it works",
     "trust": [
       "100% on your device",
@@ -169,10 +168,9 @@
   },
   "cta": {
     "title": "Let's take a slow breath together",
-    "subtitle": "Luno is almost here. A quieter, kinder corner of your iPhone — coming soon.",
-    "comingSoon": "Coming soon on the",
-    "appStore": "App Store",
-    "footnote": "iPhone · iOS 26 · Free to begin"
+    "subtitle": "A quieter, kinder corner of your iPhone.",
+    "badgeLabel": "Download on the App Store",
+    "footnote": "iPhone · iOS 26"
   },
   "footer": {
     "tagline": "A kawaii moon spirit for breathing, sleep, and calm — private by design.",

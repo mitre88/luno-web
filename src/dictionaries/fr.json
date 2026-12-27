@@ -31,8 +31,7 @@
     "titleAccent": "une respiration",
     "titleLine2": "à la fois",
     "subtitle": "Voici Luno, un petit esprit lunaire endormi qui respire avec vous, apaise vos soirées et garde votre calme tout près. Doux par conception, privé par défaut.",
-    "comingSoon": "Bientôt sur l'",
-    "appStore": "App Store",
+    "badgeLabel": "Télécharger dans l'App Store",
     "secondaryCta": "Voir comment ça marche",
     "trust": [
       "100 % sur votre appareil",
@@ -169,10 +168,9 @@
   },
   "cta": {
     "title": "Prenons une lente respiration, ensemble",
-    "subtitle": "Luno arrive bientôt. Un coin plus calme et plus doux de votre iPhone, très prochainement.",
-    "comingSoon": "Bientôt sur l'",
-    "appStore": "App Store",
-    "footnote": "iPhone · iOS 26 · Gratuit pour commencer"
+    "subtitle": "Un coin plus calme et plus doux de votre iPhone.",
+    "badgeLabel": "Télécharger dans l'App Store",
+    "footnote": "iPhone · iOS 26"
   },
   "footer": {
     "tagline": "Un esprit lunaire kawaii pour respirer, dormir et trouver le calme, privé par conception.",

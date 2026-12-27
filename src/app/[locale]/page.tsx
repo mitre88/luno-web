@@ -24,7 +24,7 @@ export default async function Home({
       <Science t={dict.science} />
       <HowItWorks t={dict.how} phone={dict.phone} />
       <PrivacyFirst t={dict.privacyFirst} />
-      <FinalCTA t={dict.cta} />
+      <FinalCTA locale={locale} t={dict.cta} />
     </>
   );
 }
